@@ -1280,7 +1280,7 @@
   function celebrate() {
     if (motionQuery.matches) return;
     fx.replaceChildren();
-    const colors = ["#ffffff", "#ffe7a8", "#b9dcff", "#ffd5e4", "#fff4cc"];
+    const colors = ["#fff7f2", "#e7b3a4", "#b93a28", "#f4efe6"];
     const count = 28;
     for (let i = 0; i < count; i += 1) {
       const piece = document.createElement("i");
