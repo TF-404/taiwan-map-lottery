@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T07:50:38+08:00",
+  "updated": "2026-12-08T13:56:44+08:00",
   "timezone": "Asia/Taipei",
   "window": {
     "from": "2026-12-07",
@@ -200,6 +200,22 @@
       "sourceWebPromote": "",
       "webSales": "",
       "uid": "6b0560fa26b3245efc75386b"
+    },
+    {
+      "title": "2026洄瀾美展",
+      "start": "2026-12-19",
+      "end": "2027-01-17",
+      "venue": "花蓮縣運動休閒園區A棟",
+      "address": "吉安鄉中山路一段195號",
+      "county": "花蓮縣",
+      "town": "吉安鄉",
+      "source": "文化部",
+      "category": "戲劇/舞蹈",
+      "url": "https://cloud.culture.tw/frontsite/inquiry/eventInquiryAction.do?method=doEventDetail&uid=6b168a1226b3245efc75391a",
+      "link": "culture",
+      "sourceWebPromote": "",
+      "webSales": "",
+      "uid": "6b168a1226b3245efc75391a"
     },
     {
       "title": "2026洄瀾藝術節 夢回心聲・唱響洄瀾",
@@ -1930,6 +1946,22 @@
       "uid": ""
     },
     {
+      "title": "多肉聖誕小森活｜種下掌心聖誕花園",
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "venue": "",
+      "address": "桃園市",
+      "county": "桃園市",
+      "town": "",
+      "source": "Accupass",
+      "category": "其他",
+      "url": "https://www.accupass.com/event/2611220350409811868640",
+      "link": "official",
+      "sourceWebPromote": "https://www.accupass.com/event/2611220350409811868640",
+      "webSales": "",
+      "uid": ""
+    },
+    {
       "title": "果陀劇場《Crash, Boom Boom Love!》演唱會音樂劇",
       "start": "2026-12-12",
       "end": "2026-12-12",
@@ -3338,20 +3370,20 @@
       "uid": "6aeeeff126b3245efc7537a7"
     },
     {
-      "title": "再創巔峰",
+      "title": "阿金照相 ❘ 時間堆疊小微影像展 Stacked Time ❘ 📍 打狗好好橋",
       "start": "2026-12-07",
-      "end": "2026-12-07",
-      "venue": "衛武營國家藝術文化中心表演廳",
-      "address": "高雄市鳳山區三多一路1號",
+      "end": "2026-12-13",
+      "venue": "",
+      "address": "高雄市",
       "county": "高雄市",
-      "town": "鳳山區",
-      "source": "文化部",
-      "category": "音樂/表演",
-      "url": "https://www.opentix.life/program/2099766707927355393",
+      "town": "",
+      "source": "Accupass",
+      "category": "其他",
+      "url": "https://www.accupass.com/event/2611130701532001072556",
       "link": "official",
-      "sourceWebPromote": "https://www.opentix.life/program/2099766707927355393",
-      "webSales": "https://www.opentix.life/program/2099766707927355393",
-      "uid": "6aad71c426b324165c32e4ef"
+      "sourceWebPromote": "https://www.accupass.com/event/2611130701532001072556",
+      "webSales": "",
+      "uid": ""
     },
     {
       "title": "《世紀首登：聖母峰1953》VR沉浸大展",
@@ -4346,22 +4378,6 @@
       "uid": "6a7761f926b32427d0604390"
     },
     {
-      "title": "互動聲光聖誕花圈｜科技 × 花藝的跨界手作 12/12 高雄一日課程",
-      "start": "2026-12-12",
-      "end": "2026-12-12",
-      "venue": "",
-      "address": "高雄市",
-      "county": "高雄市",
-      "town": "",
-      "source": "Accupass",
-      "category": "講座/研習",
-      "url": "https://www.accupass.com/event/2611260613001318886300",
-      "link": "official",
-      "sourceWebPromote": "https://www.accupass.com/event/2611260613001318886300",
-      "webSales": "",
-      "uid": ""
-    },
-    {
       "title": "左營高中舞蹈班115年舞展",
       "start": "2026-12-12",
       "end": "2026-12-12",
@@ -4682,6 +4698,22 @@
       "uid": "6a7761f926b32427d0604390"
     },
     {
+      "title": "一句話的溫度，溝通的藝術",
+      "start": "2026-12-13",
+      "end": "2026-12-13",
+      "venue": "",
+      "address": "高雄市",
+      "county": "高雄市",
+      "town": "",
+      "source": "Accupass",
+      "category": "其他",
+      "url": "https://www.accupass.com/event/2612060555251536374090",
+      "link": "official",
+      "sourceWebPromote": "https://www.accupass.com/event/2612060555251536374090",
+      "webSales": "",
+      "uid": ""
+    },
+    {
       "title": "左營高中舞蹈班115年舞展",
       "start": "2026-12-13",
       "end": "2026-12-13",
@@ -4696,22 +4728,6 @@
       "sourceWebPromote": "https://www.opentix.life/program/2107055917664522241",
       "webSales": "https://www.opentix.life/program/2107055917664522241",
       "uid": "6aca728226b324165c32e5cf"
-    },
-    {
-      "title": "兒童劇場：小孩筆記",
-      "start": "2026-12-13",
-      "end": "2026-12-13",
-      "venue": "",
-      "address": "高雄市",
-      "county": "高雄市",
-      "town": "",
-      "source": "Accupass",
-      "category": "戲劇/舞蹈",
-      "url": "https://www.accupass.com/event/2611181629396901277600",
-      "link": "official",
-      "sourceWebPromote": "https://www.accupass.com/event/2611181629396901277600",
-      "webSales": "",
-      "uid": ""
     },
     {
       "title": "笑點工作室《停下來！漫才笑響曲》",
@@ -6042,6 +6058,22 @@
       "uid": "6afeb30b26b3245efc75382a"
     },
     {
+      "title": "花園擴香石",
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "venue": "",
+      "address": "高雄市",
+      "county": "高雄市",
+      "town": "",
+      "source": "Accupass",
+      "category": "其他",
+      "url": "https://www.accupass.com/event/2610280724531371649540",
+      "link": "official",
+      "sourceWebPromote": "https://www.accupass.com/event/2610280724531371649540",
+      "webSales": "",
+      "uid": ""
+    },
+    {
       "title": "南方跳 x 蘇品文《少女須知》（中）獨立製作",
       "start": "2026-12-20",
       "end": "2026-12-20",
@@ -6250,6 +6282,22 @@
       "uid": "6ae8c3f626b3245efc75376a"
     },
     {
+      "title": "誠品書店雲林虎尾店【好事花生的味道】花生醬DIY活動",
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "venue": "",
+      "address": "雲林縣",
+      "county": "雲林縣",
+      "town": "虎尾鎮",
+      "source": "Accupass",
+      "category": "其他",
+      "url": "https://www.accupass.com/event/2612030247241559537563",
+      "link": "official",
+      "sourceWebPromote": "https://www.accupass.com/event/2612030247241559537563",
+      "webSales": "",
+      "uid": ""
+    },
+    {
       "title": "《定格微光》線上攝影展",
       "start": "2025-10-15",
       "end": "2026-12-31",
@@ -6410,6 +6458,22 @@
       "uid": "6a28644d26b3243414ccd09d"
     },
     {
+      "title": "板橋啟程初階跑步課程｜IR啟程26 S4",
+      "start": "2026-11-02",
+      "end": "2027-01-23",
+      "venue": "",
+      "address": "新北市",
+      "county": "新北市",
+      "town": "板橋區",
+      "source": "Accupass",
+      "category": "運動/戶外",
+      "url": "https://www.accupass.com/event/2610190819161646354049",
+      "link": "official",
+      "sourceWebPromote": "https://www.accupass.com/event/2610190819161646354049",
+      "webSales": "",
+      "uid": ""
+    },
+    {
       "title": "【鶯歌體驗館】寵物拓印體驗課程",
       "start": "2026-12-02",
       "end": "2026-12-31",
@@ -6422,6 +6486,22 @@
       "url": "https://www.accupass.com/event/2611090738411409451060",
       "link": "official",
       "sourceWebPromote": "https://www.accupass.com/event/2611090738411409451060",
+      "webSales": "",
+      "uid": ""
+    },
+    {
+      "title": "12/8 林口英文口說｜Toastmasters 國際英語演講會",
+      "start": "2026-12-08",
+      "end": "2026-12-08",
+      "venue": "",
+      "address": "新北市",
+      "county": "新北市",
+      "town": "林口區",
+      "source": "Accupass",
+      "category": "其他",
+      "url": "https://www.accupass.com/event/2610101039117207647760",
+      "link": "official",
+      "sourceWebPromote": "https://www.accupass.com/event/2610101039117207647760",
       "webSales": "",
       "uid": ""
     },
@@ -7786,6 +7866,22 @@
       "uid": "6ae8c3f926b3245efc753771"
     },
     {
+      "title": "【茶の英語課】以茶會友 x 沉浸式英語 x 模擬茶市集",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "venue": "",
+      "address": "嘉義縣",
+      "county": "嘉義縣",
+      "town": "",
+      "source": "Accupass",
+      "category": "市集/活動",
+      "url": "https://www.accupass.com/event/2611260642281832046550",
+      "link": "official",
+      "sourceWebPromote": "https://www.accupass.com/event/2611260642281832046550",
+      "webSales": "",
+      "uid": ""
+    },
+    {
       "title": "魔幻樂章-銅管村嘉年華",
       "start": "2026-12-19",
       "end": "2026-12-19",
@@ -8762,22 +8858,6 @@
       "uid": "6aeebf56eb43549b707fe24d"
     },
     {
-      "title": "安德烈亞・范佐 Intimacy Vol.2 鋼琴演奏會台灣站",
-      "start": "2026-12-07",
-      "end": "2026-12-07",
-      "venue": "臺中國家歌劇院 中劇院",
-      "address": "臺中市西屯區惠來路二段101號",
-      "county": "臺中市",
-      "town": "西屯區",
-      "source": "文化部",
-      "category": "音樂/表演",
-      "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1COVZN7",
-      "link": "official",
-      "sourceWebPromote": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1COVZN7",
-      "webSales": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1COVZN7",
-      "uid": "6a4d4ecf26b32427d0604154"
-    },
-    {
       "title": "青春期陪伴工作坊 | 秋穗實驗教育",
       "start": "2026-12-08",
       "end": "2027-01-05",
@@ -8854,6 +8934,22 @@
       "url": "https://www.accupass.com/event/2611080218561887014008",
       "link": "official",
       "sourceWebPromote": "https://www.accupass.com/event/2611080218561887014008",
+      "webSales": "",
+      "uid": ""
+    },
+    {
+      "title": "【台中場】關鍵選股技巧神操盤",
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "venue": "",
+      "address": "臺中市",
+      "county": "臺中市",
+      "town": "",
+      "source": "Accupass",
+      "category": "其他",
+      "url": "https://www.accupass.com/event/2611131012521953914217",
+      "link": "official",
+      "sourceWebPromote": "https://www.accupass.com/event/2611131012521953914217",
       "webSales": "",
       "uid": ""
     },
@@ -8984,22 +9080,6 @@
       "sourceWebPromote": "https://www.opentix.life/program/2102685369686896641",
       "webSales": "https://www.opentix.life/program/2102685369686896641",
       "uid": "6ab6ac3526b324165c32e53e"
-    },
-    {
-      "title": "互動聲光聖誕花圈｜科技 × 花藝的跨界手作 12/13、12/20 台中一日課程",
-      "start": "2026-12-13",
-      "end": "2026-12-20",
-      "venue": "",
-      "address": "臺中市",
-      "county": "臺中市",
-      "town": "",
-      "source": "Accupass",
-      "category": "講座/研習",
-      "url": "https://www.accupass.com/event/2611130452421913147823",
-      "link": "official",
-      "sourceWebPromote": "https://www.accupass.com/event/2611130452421913147823",
-      "webSales": "",
-      "uid": ""
     },
     {
       "title": "南美洲列車：來到台灣的節奏",
@@ -9210,6 +9290,22 @@
       "uid": "6a736fdc26b32427d0604356"
     },
     {
+      "title": "跟我這樣清，退租好放心！免費專業清潔課（12/19）",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "venue": "",
+      "address": "臺中市",
+      "county": "臺中市",
+      "town": "",
+      "source": "Accupass",
+      "category": "其他",
+      "url": "https://www.accupass.com/event/2611040838061495386178",
+      "link": "official",
+      "sourceWebPromote": "https://www.accupass.com/event/2611040838061495386178",
+      "webSales": "",
+      "uid": ""
+    },
+    {
       "title": "舞笛室內樂團聖誕親子音樂劇 《聖誕快樂！快來打開胡桃鉗音樂故事書》",
       "start": "2026-12-19",
       "end": "2026-12-19",
@@ -9256,6 +9352,22 @@
       "sourceWebPromote": "https://www.opentix.life/program/2115710740029333504",
       "webSales": "https://www.opentix.life/program/2115710740029333504",
       "uid": "6aecb87726b3245efc753794"
+    },
+    {
+      "title": "互動聲光聖誕花圈｜科技 × 花藝的跨界手作 12/20 台中一日課程",
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "venue": "",
+      "address": "臺中市",
+      "county": "臺中市",
+      "town": "",
+      "source": "Accupass",
+      "category": "講座/研習",
+      "url": "https://www.accupass.com/event/2611130452421913147823",
+      "link": "official",
+      "sourceWebPromote": "https://www.accupass.com/event/2611130452421913147823",
+      "webSales": "",
+      "uid": ""
     },
     {
       "title": "主修音樂10週年X琢璞藝術學院舞蹈音樂會",
@@ -9562,6 +9674,22 @@
       "uid": "6ad46eeaeb43ead9f13aebcc"
     },
     {
+      "title": "【2026】11~12月份台北攀岩初岩確保(Toprope)課程-周日班",
+      "start": "2026-11-15",
+      "end": "2026-12-27",
+      "venue": "",
+      "address": "新北市",
+      "county": "臺北市",
+      "town": "",
+      "source": "Accupass",
+      "category": "講座/研習",
+      "url": "https://www.accupass.com/event/2611070234311076382840",
+      "link": "official",
+      "sourceWebPromote": "https://www.accupass.com/event/2611070234311076382840",
+      "webSales": "",
+      "uid": ""
+    },
+    {
       "title": "115年度高級中等學校「飛越海洋、創藝臺灣」海洋美學夏令營作品巡迴展",
       "start": "2026-11-26",
       "end": "2026-12-09",
@@ -9624,86 +9752,6 @@
       "sourceWebPromote": "https://www.accupass.com/event/2611150509233652406730",
       "webSales": "",
       "uid": ""
-    },
-    {
-      "title": "【讀劇匯】原創音樂劇《On Air》",
-      "start": "2026-12-07",
-      "end": "2026-12-07",
-      "venue": "PLAY HUB 玩・劇 創意基地",
-      "address": "臺北市大安區建國南路一段177號",
-      "county": "臺北市",
-      "town": "大安區",
-      "source": "文化部",
-      "category": "戲劇/舞蹈",
-      "url": "https://www.opentix.life/program/2107010598838661121",
-      "link": "official",
-      "sourceWebPromote": "https://www.opentix.life/program/2107010598838661121",
-      "webSales": "https://www.opentix.life/program/2107010598838661121",
-      "uid": "6acd158326b324165c32e5ea"
-    },
-    {
-      "title": "2026年陳盈伶與朋友們的音樂會-藝海無涯且悠遊",
-      "start": "2026-12-07",
-      "end": "2026-12-07",
-      "venue": "國家兩廳院演奏廳",
-      "address": "臺北市中正區中山南路21-1號",
-      "county": "臺北市",
-      "town": "中正區",
-      "source": "文化部",
-      "category": "音樂/表演",
-      "url": "https://www.opentix.life/program/2111009830742409217",
-      "link": "official",
-      "sourceWebPromote": "https://www.opentix.life/program/2111009830742409217",
-      "webSales": "https://www.opentix.life/program/2111009830742409217",
-      "uid": "6ada44ba26b3245efc75370a"
-    },
-    {
-      "title": "文化觀光傳統表演藝術劇場-臺北戲棚",
-      "start": "2026-12-07",
-      "end": "2026-12-07",
-      "venue": "台泥大樓士敏廳",
-      "address": "臺北市中山區中山北路二段113號3樓",
-      "county": "臺北市",
-      "town": "中山區",
-      "source": "文化部",
-      "category": "戲劇/舞蹈",
-      "url": "https://www.opentix.life/program/1863403624657735681",
-      "link": "official",
-      "sourceWebPromote": "https://www.opentix.life/program/1863403624657735681",
-      "webSales": "https://www.opentix.life/program/1863403624657735681",
-      "uid": "674de83326b324689882a4b2"
-    },
-    {
-      "title": "日本高知縣觀光旅遊講座 (12/7 台北免費活動)",
-      "start": "2026-12-07",
-      "end": "2026-12-07",
-      "venue": "",
-      "address": "臺北市",
-      "county": "臺北市",
-      "town": "",
-      "source": "Accupass",
-      "category": "講座/研習",
-      "url": "https://www.accupass.com/event/2611030210565248055000",
-      "link": "official",
-      "sourceWebPromote": "https://www.accupass.com/event/2611030210565248055000",
-      "webSales": "",
-      "uid": ""
-    },
-    {
-      "title": "靈性之光—青韵合唱團2026年度音樂會",
-      "start": "2026-12-07",
-      "end": "2026-12-07",
-      "venue": "國家音樂廳",
-      "address": "臺北市中正區中山南路21-1號，信義路側",
-      "county": "臺北市",
-      "town": "中正區",
-      "source": "文化部",
-      "category": "音樂/表演",
-      "url": "https://www.opentix.life/program/2104779742909665281",
-      "link": "official",
-      "sourceWebPromote": "https://www.opentix.life/program/2104779742909665281",
-      "webSales": "https://www.opentix.life/program/2104779742909665281",
-      "uid": "6abfe67d26b324165c32e584"
     },
     {
       "title": "2026兩廳院會員歲末派對特別企畫《廳院夢紅樓》",
@@ -10714,22 +10762,6 @@
       "uid": "6ac52c8126b324165c32e5a8"
     },
     {
-      "title": "目聶仔影展 3：今天不拍片！—無機採集生活 ／Bak Nih-a Film Fesitval: Camera No More––Cameraless Life Collecting",
-      "start": "2026-12-12",
-      "end": "2026-12-12",
-      "venue": "",
-      "address": "臺北市",
-      "county": "臺北市",
-      "town": "",
-      "source": "Accupass",
-      "category": "其他",
-      "url": "https://www.accupass.com/event/2611161530481064247146",
-      "link": "official",
-      "sourceWebPromote": "https://www.accupass.com/event/2611161530481064247146",
-      "webSales": "",
-      "uid": ""
-    },
-    {
       "title": "坂本龍一｜觀音・聽時",
       "start": "2026-12-12",
       "end": "2026-12-12",
@@ -11434,22 +11466,6 @@
       "uid": "6a9ef12d26b324165c32e37d"
     },
     {
-      "title": "2026 數位韌性論壇 打造新數位國家韌性",
-      "start": "2026-12-15",
-      "end": "2026-12-15",
-      "venue": "",
-      "address": "臺北市",
-      "county": "臺北市",
-      "town": "",
-      "source": "Accupass",
-      "category": "其他",
-      "url": "https://www.accupass.com/event/2612011054073609179490",
-      "link": "official",
-      "sourceWebPromote": "https://www.accupass.com/event/2612011054073609179490",
-      "webSales": "",
-      "uid": ""
-    },
-    {
       "title": "2026戲劇獎人物講座｜燈光與舞臺的相愛相殺",
       "start": "2026-12-15",
       "end": "2026-12-15",
@@ -11562,6 +11578,22 @@
       "uid": "6b11a25b26b3245efc7538ed"
     },
     {
+      "title": "木石共鳴｜演奏會",
+      "start": "2026-12-16",
+      "end": "2026-12-16",
+      "venue": "",
+      "address": "臺北市",
+      "county": "臺北市",
+      "town": "",
+      "source": "Accupass",
+      "category": "音樂/表演",
+      "url": "https://www.accupass.com/event/2611241244469645170240",
+      "link": "official",
+      "sourceWebPromote": "https://www.accupass.com/event/2611241244469645170240",
+      "webSales": "",
+      "uid": ""
+    },
+    {
       "title": "木樓合唱團《人聲旅歌：源自史詩、火焰與聲的歸宿》",
       "start": "2026-12-16",
       "end": "2026-12-16",
@@ -11626,20 +11658,20 @@
       "uid": "6ac3db0126b324165c32e5a0"
     },
     {
-      "title": "亞瑟老師每月一卦。12月份【仙人指路易經卜卦問事服務】",
+      "title": "面白放送",
       "start": "2026-12-16",
       "end": "2026-12-16",
-      "venue": "",
-      "address": "臺北市",
+      "venue": "光啟社（光啟社攝影棚）",
+      "address": "臺北市大安區敦化南路一段233巷20號",
       "county": "臺北市",
-      "town": "",
-      "source": "Accupass",
-      "category": "其他",
-      "url": "https://www.accupass.com/event/2611082301421879875304",
+      "town": "大安區",
+      "source": "文化部",
+      "category": "戲劇/舞蹈",
+      "url": "https://www.opentix.life/program/2118641415731224576",
       "link": "official",
-      "sourceWebPromote": "https://www.accupass.com/event/2611082301421879875304",
-      "webSales": "",
-      "uid": ""
+      "sourceWebPromote": "https://www.opentix.life/program/2118641415731224576",
+      "webSales": "https://www.opentix.life/program/2118641415731224576",
+      "uid": "6b16e67c26b3245efc753921"
     },
     {
       "title": "娛人時代《班會別鬧！》",
@@ -11656,6 +11688,22 @@
       "sourceWebPromote": "https://www.opentix.life/program/2035978919460421633",
       "webSales": "https://www.opentix.life/program/2035978919460421633",
       "uid": "69cea12726b3242a48a9e072"
+    },
+    {
+      "title": "AI時代的家長新課題 x AI素養講師與雙寶爸 DK_Papa",
+      "start": "2026-12-16",
+      "end": "2026-12-23",
+      "venue": "",
+      "address": "臺北市",
+      "county": "臺北市",
+      "town": "",
+      "source": "Accupass",
+      "category": "其他",
+      "url": "https://www.accupass.com/event/2611100800252475958710",
+      "link": "official",
+      "sourceWebPromote": "https://www.accupass.com/event/2611100800252475958710",
+      "webSales": "",
+      "uid": ""
     },
     {
       "title": "《神隱少女》舞台劇",
@@ -11930,6 +11978,22 @@
       "uid": "6ad7a1c226b3245efc7536c5"
     },
     {
+      "title": "誠品親子音樂劇《阿卡的兒歌大冒險》三部曲—時光旅行篇",
+      "start": "2026-12-18",
+      "end": "2026-12-18",
+      "venue": "誠品表演廳",
+      "address": "臺北市信義區菸廠路88號B1",
+      "county": "臺北市",
+      "town": "信義區",
+      "source": "文化部",
+      "category": "親子",
+      "url": "https://www.opentix.life/program/2064993947364380673",
+      "link": "official",
+      "sourceWebPromote": "https://www.opentix.life/program/2064993947364380673",
+      "webSales": "https://www.opentix.life/program/2064993947364380673",
+      "uid": "6a3181d326b3243414ccd367"
+    },
+    {
       "title": "過渡空間2026年首部劇場作品《過渡》",
       "start": "2026-12-18",
       "end": "2026-12-18",
@@ -11944,6 +12008,22 @@
       "sourceWebPromote": "https://www.opentix.life/program/2009540733916356608",
       "webSales": "https://www.opentix.life/program/2009540733916356608",
       "uid": "6967cc7726b3243b1ca0bf5c"
+    },
+    {
+      "title": "VERSE x 椅子樂團 十週年秘密聚會",
+      "start": "2026-12-18",
+      "end": "2026-12-18",
+      "venue": "",
+      "address": "臺北市",
+      "county": "臺北市",
+      "town": "",
+      "source": "Accupass",
+      "category": "其他",
+      "url": "https://www.accupass.com/event/2611270927221008604151",
+      "link": "official",
+      "sourceWebPromote": "https://www.accupass.com/event/2611270927221008604151",
+      "webSales": "",
+      "uid": ""
     },
     {
       "title": "⟪冷焰⟫ Marc Danel與李昀陽",
@@ -12072,22 +12152,6 @@
       "sourceWebPromote": "https://www.opentix.life/program/2110984824930779136",
       "webSales": "https://www.opentix.life/program/2110984824930779136",
       "uid": "6ada44ba26b3245efc75370c"
-    },
-    {
-      "title": "【香遇研華｜個性香水好幸運】2026/12/19(六)｜115年研華科技單身聯誼活動 ｜戀愛大學",
-      "start": "2026-12-19",
-      "end": "2026-12-19",
-      "venue": "",
-      "address": "臺北市",
-      "county": "臺北市",
-      "town": "",
-      "source": "Accupass",
-      "category": "其他",
-      "url": "https://www.accupass.com/event/2611060610131080068568",
-      "link": "official",
-      "sourceWebPromote": "https://www.accupass.com/event/2611060610131080068568",
-      "webSales": "",
-      "uid": ""
     },
     {
       "title": "【讀劇匯】音樂劇《找死俱樂部》讀劇演出",
@@ -12490,6 +12554,22 @@
       "uid": "6ab7fdbd26b324165c32e540"
     },
     {
+      "title": "【12/20(日) ViBES歌喉響宴KTV清新唱歌團】",
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "venue": "",
+      "address": "臺北市",
+      "county": "臺北市",
+      "town": "",
+      "source": "Accupass",
+      "category": "其他",
+      "url": "https://www.accupass.com/event/2611191229372005707943",
+      "link": "official",
+      "sourceWebPromote": "https://www.accupass.com/event/2611191229372005707943",
+      "webSales": "",
+      "uid": ""
+    },
+    {
       "title": "【讀劇匯】音樂劇《刻在你心底的名字》讀劇演出",
       "start": "2026-12-20",
       "end": "2026-12-20",
@@ -12682,6 +12762,22 @@
       "uid": "6a6cd5a826b32427d060430f"
     },
     {
+      "title": "愛在脊時2026慈善音樂會",
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "venue": "陽明交通大學陽明校區表演廳",
+      "address": "臺北市北投區立農街二段155號",
+      "county": "臺北市",
+      "town": "北投區",
+      "source": "文化部",
+      "category": "音樂/表演",
+      "url": "https://www.opentix.life/program/2128772393469005825",
+      "link": "official",
+      "sourceWebPromote": "https://www.opentix.life/program/2128772393469005825",
+      "webSales": "https://www.opentix.life/program/2128772393469005825",
+      "uid": "6b16e67b26b3245efc75391b"
+    },
+    {
       "title": "誠品親子音樂劇《阿卡的兒歌大冒險》三部曲—時光旅行篇",
       "start": "2026-12-20",
       "end": "2026-12-20",
@@ -12696,22 +12792,6 @@
       "sourceWebPromote": "https://www.opentix.life/program/2064993947364380673",
       "webSales": "https://www.opentix.life/program/2064993947364380673",
       "uid": "6a3181d326b3243414ccd367"
-    },
-    {
-      "title": "膠彩年畫體驗課 2027",
-      "start": "2026-12-20",
-      "end": "2027-02-28",
-      "venue": "",
-      "address": "臺北市",
-      "county": "臺北市",
-      "town": "",
-      "source": "Accupass",
-      "category": "其他",
-      "url": "https://www.accupass.com/event/2611220143131195527418",
-      "link": "official",
-      "sourceWebPromote": "https://www.accupass.com/event/2611220143131195527418",
-      "webSales": "",
-      "uid": ""
     },
     {
       "title": "寶吉祥歌之饗宴17-贊聲 陳怡婷演唱會",
