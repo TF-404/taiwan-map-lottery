@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T21:38:23+08:00",
+  "updated": "2026-12-16T16:19:04+08:00",
   "timezone": "Asia/Taipei",
   "window": {
     "from": "2026-12-14",
@@ -56,22 +56,6 @@
       "sourceWebPromote": "",
       "webSales": "",
       "uid": "6977d86a26b32454e437c46e"
-    },
-    {
-      "title": "新手村 節目",
-      "start": "2026-12-09",
-      "end": "2026-12-16",
-      "venue": "宜蘭演藝廳",
-      "address": "宜蘭縣宜蘭市中山路二段482號",
-      "county": "宜蘭縣",
-      "town": "宜蘭市",
-      "source": "文化部",
-      "category": "音樂/表演",
-      "url": "https://www.opentix.life/program/2039242432009113601",
-      "link": "official",
-      "sourceWebPromote": "https://www.opentix.life/program/2039242432009113601",
-      "webSales": "https://www.opentix.life/program/2039242432009113601",
-      "uid": "69cd4fb526b3242a48a9dfff"
     },
     {
       "title": "新手村 節目",
@@ -280,22 +264,6 @@
       "sourceWebPromote": "",
       "webSales": "",
       "uid": "6aec434c26b3245efc753791"
-    },
-    {
-      "title": "花蓮鐵道電影院｜12月 ▸▸ 如果可以我想睡在電影院 ▸▸TIDF台灣國際紀錄片影展 2026花蓮巡迴場 ▸▸ 12/20・外來零件",
-      "start": "2026-12-20",
-      "end": "2026-12-20",
-      "venue": "",
-      "address": "花蓮縣",
-      "county": "花蓮縣",
-      "town": "花蓮市",
-      "source": "Accupass",
-      "category": "其他",
-      "url": "https://www.accupass.com/event/2611060920367554387750",
-      "link": "official",
-      "sourceWebPromote": "https://www.accupass.com/event/2611060920367554387750",
-      "webSales": "",
-      "uid": ""
     },
     {
       "title": "金門縣書法學會―《豪爽輝灑筆竟情真》年度會員展暨邀請兩岸書會作品參聯展",
@@ -1930,6 +1898,22 @@
       "uid": "6a3ed9eb26b3247a14361dd4"
     },
     {
+      "title": "【2026聖誕玩具搬家派對】免費活動-聖誕限定故事屋",
+      "start": "2026-12-16",
+      "end": "2026-12-26",
+      "venue": "",
+      "address": "桃園市",
+      "county": "桃園市",
+      "town": "",
+      "source": "Accupass",
+      "category": "其他",
+      "url": "https://www.accupass.com/event/2611291519391927099055",
+      "link": "official",
+      "sourceWebPromote": "https://www.accupass.com/event/2611291519391927099055",
+      "webSales": "",
+      "uid": ""
+    },
+    {
       "title": "《吟遊詩人的新唸歌——桃園米倉》",
       "start": "2026-12-18",
       "end": "2026-12-18",
@@ -3290,22 +3274,6 @@
       "uid": "6aeeeff126b3245efc7537a7"
     },
     {
-      "title": "潮間湧動 2026 Free Open Day徵件展 海灣中的承浪與造浪",
-      "start": "2026-12-04",
-      "end": "2026-12-27",
-      "venue": "",
-      "address": "高雄市",
-      "county": "高雄市",
-      "town": "",
-      "source": "Accupass",
-      "category": "其他",
-      "url": "https://www.accupass.com/event/2611260500511836515470",
-      "link": "official",
-      "sourceWebPromote": "https://www.accupass.com/event/2611260500511836515470",
-      "webSales": "",
-      "uid": ""
-    },
-    {
       "title": "動物王國大探險展-比薩大學自然史博物館 高雄站",
       "start": "2026-12-12",
       "end": "2027-03-07",
@@ -3320,118 +3288,6 @@
       "sourceWebPromote": "https://www.opentix.life/program/2112025648284856321",
       "webSales": "https://www.opentix.life/program/2112025648284856321",
       "uid": "6ad8f32e26b3245efc7536fe"
-    },
-    {
-      "title": "12月高雄市電影館｜日光",
-      "start": "2026-12-15",
-      "end": "2026-12-15",
-      "venue": "高雄市電影館3樓",
-      "address": "高雄市鹽埕區河西路10號",
-      "county": "高雄市",
-      "town": "鹽埕區",
-      "source": "文化部",
-      "category": "其他",
-      "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVC79H",
-      "link": "official",
-      "sourceWebPromote": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVC79H",
-      "webSales": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVC79H",
-      "uid": "6b06a61326b3245efc753884"
-    },
-    {
-      "title": "12月高雄市電影館｜沙丘：第三部",
-      "start": "2026-12-15",
-      "end": "2026-12-15",
-      "venue": "內惟藝術中心 Reel one 1廳",
-      "address": "高雄市鼓山區馬卡道路329號",
-      "county": "高雄市",
-      "town": "鼓山區",
-      "source": "文化部",
-      "category": "其他",
-      "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVCC3Z",
-      "link": "official",
-      "sourceWebPromote": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVCC3Z",
-      "webSales": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVCC3Z",
-      "uid": "6b0804be26b3245efc75388f"
-    },
-    {
-      "title": "12月高雄市電影館｜南國再見，南國",
-      "start": "2026-12-15",
-      "end": "2026-12-15",
-      "venue": "高雄市電影館3樓",
-      "address": "高雄市鹽埕區河西路10號",
-      "county": "高雄市",
-      "town": "鹽埕區",
-      "source": "文化部",
-      "category": "其他",
-      "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IOSO2O",
-      "link": "official",
-      "sourceWebPromote": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IOSO2O",
-      "webSales": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IOSO2O",
-      "uid": "6afeb30b26b3245efc75382c"
-    },
-    {
-      "title": "12月高雄市電影館｜袒裎相見",
-      "start": "2026-12-15",
-      "end": "2026-12-15",
-      "venue": "內惟藝術中心 Reel two 2廳",
-      "address": "高雄市鼓山區馬卡道路329號",
-      "county": "高雄市",
-      "town": "鼓山區",
-      "source": "文化部",
-      "category": "其他",
-      "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVCC28",
-      "link": "official",
-      "sourceWebPromote": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVCC28",
-      "webSales": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVCC28",
-      "uid": "6b06a61326b3245efc753885"
-    },
-    {
-      "title": "12月高雄市電影館｜無處安放我的雙眼",
-      "start": "2026-12-15",
-      "end": "2026-12-15",
-      "venue": "內惟藝術中心 Reel two 2廳",
-      "address": "高雄市鼓山區馬卡道路329號",
-      "county": "高雄市",
-      "town": "鼓山區",
-      "source": "文化部",
-      "category": "其他",
-      "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVCC3R",
-      "link": "official",
-      "sourceWebPromote": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVCC3R",
-      "webSales": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVCC3R",
-      "uid": "6b0804be26b3245efc75388e"
-    },
-    {
-      "title": "12月高雄市電影館｜窗外有藍天 4K經典數位修復",
-      "start": "2026-12-15",
-      "end": "2026-12-15",
-      "venue": "高雄市電影館3樓",
-      "address": "高雄市鹽埕區河西路10號",
-      "county": "高雄市",
-      "town": "鹽埕區",
-      "source": "文化部",
-      "category": "其他",
-      "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVC78G",
-      "link": "official",
-      "sourceWebPromote": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVC78G",
-      "webSales": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVC78G",
-      "uid": "6b06a61326b3245efc753880"
-    },
-    {
-      "title": "12月高雄市電影館｜盧丹的惡魔",
-      "start": "2026-12-15",
-      "end": "2026-12-15",
-      "venue": "內惟藝術中心 Reel two 2廳",
-      "address": "高雄市鼓山區馬卡道路329號",
-      "county": "高雄市",
-      "town": "鼓山區",
-      "source": "文化部",
-      "category": "其他",
-      "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVC789",
-      "link": "official",
-      "sourceWebPromote": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVC789",
-      "webSales": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVC789",
-      "uid": "6b06a61326b3245efc75387f"
     },
     {
       "title": "《世紀首登：聖母峰1953》VR沉浸大展",
@@ -4696,6 +4552,22 @@
       "sourceWebPromote": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IOFDIW",
       "webSales": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IOFDIW",
       "uid": "6afeb30b26b3245efc75382a"
+    },
+    {
+      "title": "花園擴香石",
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "venue": "",
+      "address": "高雄市",
+      "county": "高雄市",
+      "town": "",
+      "source": "Accupass",
+      "category": "其他",
+      "url": "https://www.accupass.com/event/2610280724531371649540",
+      "link": "official",
+      "sourceWebPromote": "https://www.accupass.com/event/2610280724531371649540",
+      "webSales": "",
+      "uid": ""
     },
     {
       "title": "南方跳 x 蘇品文《少女須知》（中）獨立製作",
@@ -8234,6 +8106,22 @@
       "uid": "6af1fe7c26b3245efc7537b6"
     },
     {
+      "title": "誠品書店竹北遠百店｜采實姐姐說故事《卡里小鎮的大時鐘》",
+      "start": "2026-12-27",
+      "end": "2026-12-27",
+      "venue": "",
+      "address": "新竹縣",
+      "county": "新竹縣",
+      "town": "竹北市",
+      "source": "Accupass",
+      "category": "其他",
+      "url": "https://www.accupass.com/event/2611230947051050459612",
+      "link": "official",
+      "sourceWebPromote": "https://www.accupass.com/event/2611230947051050459612",
+      "webSales": "",
+      "uid": ""
+    },
+    {
       "title": "2026嘉義市國際管樂節-日本早稻田大學爵士大樂隊",
       "start": "2026-12-20",
       "end": "2026-12-20",
@@ -8328,22 +8216,6 @@
       "sourceWebPromote": "",
       "webSales": "",
       "uid": "69cc269326b3242a48a9dfc1"
-    },
-    {
-      "title": "新手村 節目",
-      "start": "2026-12-08",
-      "end": "2026-12-16",
-      "venue": "嘉義縣表演藝術中心演藝廳",
-      "address": "嘉義縣民雄鄉建國路二段265號",
-      "county": "嘉義縣",
-      "town": "民雄鄉",
-      "source": "文化部",
-      "category": "音樂/表演",
-      "url": "https://www.opentix.life/program/2039242432009113601",
-      "link": "official",
-      "sourceWebPromote": "https://www.opentix.life/program/2039242432009113601",
-      "webSales": "https://www.opentix.life/program/2039242432009113601",
-      "uid": "69cd4fb526b3242a48a9dfff"
     },
     {
       "title": "【茶の英語課】以茶會友 x 沉浸式英語 x 模擬茶市集",
@@ -10154,22 +10026,6 @@
       "uid": "6ad46eeaeb43ead9f13aebcc"
     },
     {
-      "title": "【2026】11~12月份台北攀岩初岩確保(Toprope)課程-周日班",
-      "start": "2026-11-15",
-      "end": "2026-12-27",
-      "venue": "",
-      "address": "新北市",
-      "county": "臺北市",
-      "town": "",
-      "source": "Accupass",
-      "category": "講座/研習",
-      "url": "https://www.accupass.com/event/2611070234311076382840",
-      "link": "official",
-      "sourceWebPromote": "https://www.accupass.com/event/2611070234311076382840",
-      "webSales": "",
-      "uid": ""
-    },
-    {
       "title": "藝教紀元—水墨藝術教育暨黃光男教授創作特展",
       "start": "2026-11-28",
       "end": "2026-12-27",
@@ -10248,22 +10104,6 @@
       "sourceWebPromote": "https://www.accupass.com/event/2611250743283658544500",
       "webSales": "",
       "uid": ""
-    },
-    {
-      "title": "潘昱同鋼琴獨奏會",
-      "start": "2026-12-15",
-      "end": "2026-12-15",
-      "venue": "國家兩廳院演奏廳",
-      "address": "臺北市中正區中山南路21-1號",
-      "county": "臺北市",
-      "town": "中正區",
-      "source": "文化部",
-      "category": "音樂/表演",
-      "url": "https://www.opentix.life/program/2102965715002503169",
-      "link": "official",
-      "sourceWebPromote": "https://www.opentix.life/program/2102965715002503169",
-      "webSales": "https://www.opentix.life/program/2102965715002503169",
-      "uid": "6abe953a26b324165c32e56e"
     },
     {
       "title": "【讀劇匯】音樂劇《刻在你心底的名字》讀劇演出",
@@ -10474,6 +10314,22 @@
       "uid": "6ac3db0126b324165c32e5a0"
     },
     {
+      "title": "您家寶貝值多少？上古藝術歲末鑑寶下午茶｜李立民現場鑑定",
+      "start": "2026-12-17",
+      "end": "2027-01-21",
+      "venue": "",
+      "address": "臺北市",
+      "county": "臺北市",
+      "town": "",
+      "source": "Accupass",
+      "category": "其他",
+      "url": "https://www.accupass.com/event/2612100902504401112550",
+      "link": "official",
+      "sourceWebPromote": "https://www.accupass.com/event/2612100902504401112550",
+      "webSales": "",
+      "uid": ""
+    },
+    {
       "title": "陳必先2026鋼琴獨奏會─紀念曹永坤先生逝世20周年",
       "start": "2026-12-17",
       "end": "2026-12-17",
@@ -10536,6 +10392,22 @@
       "sourceWebPromote": "https://www.opentix.life/program/2080142462134394880",
       "webSales": "https://www.opentix.life/program/2080142462134394880",
       "uid": "6a6b844f26b32427d06042fe"
+    },
+    {
+      "title": "【台北101限定】2027 啟動內在力量 × 高價值人生 x AI 時代個人戰略佈局",
+      "start": "2026-12-18",
+      "end": "2026-12-18",
+      "venue": "",
+      "address": "臺北市",
+      "county": "臺北市",
+      "town": "",
+      "source": "Accupass",
+      "category": "其他",
+      "url": "https://www.accupass.com/event/2612100934432083821480",
+      "link": "official",
+      "sourceWebPromote": "https://www.accupass.com/event/2612100934432083821480",
+      "webSales": "",
+      "uid": ""
     },
     {
       "title": "【讀劇匯】音樂劇《刻在你心底的名字》讀劇演出",
@@ -10986,22 +10858,6 @@
       "uid": "696e63c026b3243b1ca0c0c3"
     },
     {
-      "title": "入座黎巴嫩小客廳：五感體驗阿拉伯",
-      "start": "2026-12-19",
-      "end": "2026-12-19",
-      "venue": "",
-      "address": "臺北市",
-      "county": "臺北市",
-      "town": "",
-      "source": "Accupass",
-      "category": "其他",
-      "url": "https://www.accupass.com/event/2611240427161677421959",
-      "link": "official",
-      "sourceWebPromote": "https://www.accupass.com/event/2611240427161677421959",
-      "webSales": "",
-      "uid": ""
-    },
-    {
       "title": "不可能在一個晚上演完莎士比亞全集吧?",
       "start": "2026-12-19",
       "end": "2026-12-19",
@@ -11384,22 +11240,6 @@
       "sourceWebPromote": "https://www.opentix.life/program/2098029137676382209",
       "webSales": "https://www.opentix.life/program/2098029137676382209",
       "uid": "6aa97d4126b324165c32e40c"
-    },
-    {
-      "title": "2026 CREATORS年度展覽「繞一下 Taking the Long Way」｜策展人導覽",
-      "start": "2026-12-20",
-      "end": "2026-12-20",
-      "venue": "",
-      "address": "臺北市",
-      "county": "臺北市",
-      "town": "",
-      "source": "Accupass",
-      "category": "展覽",
-      "url": "https://www.accupass.com/event/2611120839275992848780",
-      "link": "official",
-      "sourceWebPromote": "https://www.accupass.com/event/2611120839275992848780",
-      "webSales": "",
-      "uid": ""
     },
     {
       "title": "2026管風琴推廣音樂會《暖冬之聲》",
@@ -13722,22 +13562,6 @@
       "uid": "69b06ec526b3242a48a9d9ae"
     },
     {
-      "title": "台南｜【油畫/肌理畫自由選】週三 16:00｜新生$500",
-      "start": "2026-12-02",
-      "end": "2026-12-30",
-      "venue": "",
-      "address": "臺南市",
-      "county": "臺南市",
-      "town": "",
-      "source": "Accupass",
-      "category": "其他",
-      "url": "https://www.accupass.com/event/2611170342146848653840",
-      "link": "official",
-      "sourceWebPromote": "https://www.accupass.com/event/2611170342146848653840",
-      "webSales": "",
-      "uid": ""
-    },
-    {
       "title": "台南｜【油畫/炭筆素描自由選】週五14:00｜新生$500",
       "start": "2026-12-04",
       "end": "2027-01-29",
@@ -13750,6 +13574,22 @@
       "url": "https://www.accupass.com/event/2611170355572078082500",
       "link": "official",
       "sourceWebPromote": "https://www.accupass.com/event/2611170355572078082500",
+      "webSales": "",
+      "uid": ""
+    },
+    {
+      "title": "台南｜永康教室｜香氛公益小聚｜11月~1月｜年終質感派對 × 耶誕香氣靈感小聚：材料供應商帶你從選香到應用實作｜應用 × 調香 × 品牌交流",
+      "start": "2026-12-06",
+      "end": "2027-02-02",
+      "venue": "",
+      "address": "臺南市",
+      "county": "臺南市",
+      "town": "永康區",
+      "source": "Accupass",
+      "category": "其他",
+      "url": "https://www.accupass.com/event/2611190917381384943460",
+      "link": "official",
+      "sourceWebPromote": "https://www.accupass.com/event/2611190917381384943460",
       "webSales": "",
       "uid": ""
     },
