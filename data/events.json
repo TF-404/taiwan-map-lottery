@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T04:59:42+08:00",
+  "updated": "2026-12-22T07:58:16+08:00",
   "timezone": "Asia/Taipei",
   "window": {
     "from": "2026-12-21",
@@ -1450,6 +1450,22 @@
       "uid": "6a3ed9eb26b3247a14361dd4"
     },
     {
+      "title": "《轉化》 種子冥想 Henyō Seed Meditation（桃園大溪）",
+      "start": "2026-12-04",
+      "end": "2027-01-29",
+      "venue": "",
+      "address": "桃園市",
+      "county": "桃園市",
+      "town": "",
+      "source": "Accupass",
+      "category": "其他",
+      "url": "https://www.accupass.com/event/2611280647402097407773",
+      "link": "official",
+      "sourceWebPromote": "https://www.accupass.com/event/2611280647402097407773",
+      "webSales": "",
+      "uid": ""
+    },
+    {
       "title": "《MUTATIO》冥想手作野生沉香體驗 / 十二月特別活動",
       "start": "2026-12-28",
       "end": "2026-12-28",
@@ -2616,86 +2632,6 @@
       "sourceWebPromote": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JGYISE",
       "webSales": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JGYISE",
       "uid": "6b1a486126b3245efc753938"
-    },
-    {
-      "title": "VR體感劇院｜《漫長的告別》",
-      "start": "2026-12-21",
-      "end": "2026-12-21",
-      "venue": "VR體感劇院 互動展演區",
-      "address": "高雄市鹽埕區大義街駁二大義區C9倉庫",
-      "county": "高雄市",
-      "town": "鹽埕區",
-      "source": "文化部",
-      "category": "其他",
-      "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JH0F8O",
-      "link": "official",
-      "sourceWebPromote": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JH0F8O",
-      "webSales": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JH0F8O",
-      "uid": "6b1b956126b3246558cc50f3"
-    },
-    {
-      "title": "VR體感劇院｜《蒙娜麗莎失竊案》",
-      "start": "2026-12-21",
-      "end": "2026-12-21",
-      "venue": "VR體感劇院 互動展演區",
-      "address": "高雄市鹽埕區大義街駁二大義區C9倉庫",
-      "county": "高雄市",
-      "town": "鹽埕區",
-      "source": "文化部",
-      "category": "其他",
-      "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JGYISL",
-      "link": "official",
-      "sourceWebPromote": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JGYISL",
-      "webSales": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JGYISL",
-      "uid": "6b1b956026b3246558cc50f2"
-    },
-    {
-      "title": "VR體感劇院｜單元A《看見幻貓又何妨》",
-      "start": "2026-12-21",
-      "end": "2026-12-21",
-      "venue": "VR體感劇院 360影廳",
-      "address": "高雄市鹽埕區大義街駁二大義區C9倉庫",
-      "county": "高雄市",
-      "town": "鹽埕區",
-      "source": "文化部",
-      "category": "其他",
-      "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JH0F8V",
-      "link": "official",
-      "sourceWebPromote": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JH0F8V",
-      "webSales": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JH0F8V",
-      "uid": "6b1b956126b3246558cc50f4"
-    },
-    {
-      "title": "VR體感劇院｜單元B《遇見冰川那頭鵝》+《蔚藍危機》",
-      "start": "2026-12-21",
-      "end": "2026-12-21",
-      "venue": "VR體感劇院 360影廳",
-      "address": "高雄市鹽埕區大義街駁二大義區C9倉庫",
-      "county": "高雄市",
-      "town": "鹽埕區",
-      "source": "文化部",
-      "category": "其他",
-      "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JH0F92",
-      "link": "official",
-      "sourceWebPromote": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JH0F92",
-      "webSales": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JH0F92",
-      "uid": "6b1b956126b3246558cc50f5"
-    },
-    {
-      "title": "VR體感劇院｜單元C《戀戀畫時光》",
-      "start": "2026-12-21",
-      "end": "2026-12-21",
-      "venue": "VR體感劇院 360影廳",
-      "address": "高雄市鹽埕區大義街駁二大義區C9倉庫",
-      "county": "高雄市",
-      "town": "鹽埕區",
-      "source": "文化部",
-      "category": "其他",
-      "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JH0F99",
-      "link": "official",
-      "sourceWebPromote": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JH0F99",
-      "webSales": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JH0F99",
-      "uid": "6b1ce2d126b3246558cc50fd"
     },
     {
       "title": "《世紀首登：聖母峰1953》VR沉浸大展",
@@ -4570,22 +4506,6 @@
       "uid": "6b0804be26b3245efc753892"
     },
     {
-      "title": "從綠電到綠金!表後儲能與能源管理合規ESG產業應用交流會",
-      "start": "2026-12-30",
-      "end": "2026-12-30",
-      "venue": "",
-      "address": "高雄市",
-      "county": "高雄市",
-      "town": "",
-      "source": "Accupass",
-      "category": "其他",
-      "url": "https://www.accupass.com/event/2611300639277609033640",
-      "link": "official",
-      "sourceWebPromote": "https://www.accupass.com/event/2611300639277609033640",
-      "webSales": "",
-      "uid": ""
-    },
-    {
       "title": "當西瓜遇上草莓-蛋糕寶盒",
       "start": "2026-12-30",
       "end": "2026-12-30",
@@ -5706,6 +5626,22 @@
       "uid": "6a2b06f226b3243414ccd16b"
     },
     {
+      "title": "誠品書店竹北遠百店｜采實姐姐說故事《卡里小鎮的大時鐘》",
+      "start": "2026-12-27",
+      "end": "2026-12-27",
+      "venue": "",
+      "address": "新竹縣",
+      "county": "新竹縣",
+      "town": "竹北市",
+      "source": "Accupass",
+      "category": "其他",
+      "url": "https://www.accupass.com/event/2611230947051050459612",
+      "link": "official",
+      "sourceWebPromote": "https://www.accupass.com/event/2611230947051050459612",
+      "webSales": "",
+      "uid": ""
+    },
+    {
       "title": "三昧堂精工布袋戲展",
       "start": "2026-01-31",
       "end": "2026-12-31",
@@ -6522,22 +6458,6 @@
       "uid": ""
     },
     {
-      "title": "香韻清賞・香道課程",
-      "start": "2026-12-17",
-      "end": "2027-04-01",
-      "venue": "",
-      "address": "臺中市",
-      "county": "臺中市",
-      "town": "",
-      "source": "Accupass",
-      "category": "講座/研習",
-      "url": "https://www.accupass.com/event/2612050315131372470709",
-      "link": "official",
-      "sourceWebPromote": "https://www.accupass.com/event/2612050315131372470709",
-      "webSales": "",
-      "uid": ""
-    },
-    {
       "title": "73俱樂部+ 十二月特別計畫【走讀】Hello, 臺中！ 一日美國大兵 走讀",
       "start": "2026-12-19",
       "end": "2026-12-25",
@@ -6826,22 +6746,6 @@
       "uid": "6afbfa90eb43b0845c061f72"
     },
     {
-      "title": "【2026】11~12月份台北攀岩初岩確保(Toprope)課程-周日班",
-      "start": "2026-11-15",
-      "end": "2026-12-27",
-      "venue": "",
-      "address": "新北市",
-      "county": "臺北市",
-      "town": "",
-      "source": "Accupass",
-      "category": "講座/研習",
-      "url": "https://www.accupass.com/event/2611070234311076382840",
-      "link": "official",
-      "sourceWebPromote": "https://www.accupass.com/event/2611070234311076382840",
-      "webSales": "",
-      "uid": ""
-    },
-    {
       "title": "藝教紀元—水墨藝術教育暨黃光男教授創作特展",
       "start": "2026-11-28",
       "end": "2026-12-27",
@@ -6856,22 +6760,6 @@
       "sourceWebPromote": "https://www.arte.gov.tw/pro1_exh_now.asp?KeyID=4606",
       "webSales": "",
       "uid": "6ae19da726b3245efc753732"
-    },
-    {
-      "title": "《360d才庫共學知識庫長期訂閱方案》-2027年版(12月份)",
-      "start": "2026-12-01",
-      "end": "2026-12-31",
-      "venue": "",
-      "address": "臺北市",
-      "county": "臺北市",
-      "town": "",
-      "source": "Accupass",
-      "category": "其他",
-      "url": "https://www.accupass.com/event/2611220352401986063427",
-      "link": "official",
-      "sourceWebPromote": "https://www.accupass.com/event/2611220352401986063427",
-      "webSales": "",
-      "uid": ""
     },
     {
       "title": "老屋瑜伽｜數位排毒六感體驗｜Vol.3｜城市留白｜大稻埕：殿空間",
@@ -7048,22 +6936,6 @@
       "sourceWebPromote": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1GRIMGD",
       "webSales": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1GRIMGD",
       "uid": "6ac5340f26b324165c32e5ac"
-    },
-    {
-      "title": "12/28『北科大伯朗咖啡』健康營養導讀 讀書會：（吃的營養科學觀）#新手友善 #聽書歡迎 #營養時事 #生活營養小秘訣",
-      "start": "2026-12-28",
-      "end": "2026-12-28",
-      "venue": "",
-      "address": "臺北市",
-      "county": "臺北市",
-      "town": "",
-      "source": "Accupass",
-      "category": "其他",
-      "url": "https://www.accupass.com/event/2612030048581267017418",
-      "link": "official",
-      "sourceWebPromote": "https://www.accupass.com/event/2612030048581267017418",
-      "webSales": "",
-      "uid": ""
     },
     {
       "title": "日夕藝術 單月不限次數長期繪畫課程 ｜油畫｜素描｜水彩｜壓克力｜台北畫室",
@@ -7560,22 +7432,6 @@
       "sourceWebPromote": "",
       "webSales": "",
       "uid": "69b06ec526b3242a48a9d9ae"
-    },
-    {
-      "title": "台南｜【油畫/肌理畫自由選】週三 16:00｜新生$500",
-      "start": "2026-12-02",
-      "end": "2026-12-30",
-      "venue": "",
-      "address": "臺南市",
-      "county": "臺南市",
-      "town": "",
-      "source": "Accupass",
-      "category": "其他",
-      "url": "https://www.accupass.com/event/2611170342146848653840",
-      "link": "official",
-      "sourceWebPromote": "https://www.accupass.com/event/2611170342146848653840",
-      "webSales": "",
-      "uid": ""
     },
     {
       "title": "台南｜【油畫/炭筆素描自由選】週五14:00｜新生$500",
